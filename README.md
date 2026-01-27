@@ -16,6 +16,6 @@ I’m learning and implementing concepts step-by-step to improve my problem-solv
 
 ## Tech Stack
 - **Language:** C++
-- **Compiler:** g++ / clang++
+- **Compiler:** g++ 
 - **Tools:** VS Code, Git, GitHub
 - **OS:** Windows / Linux

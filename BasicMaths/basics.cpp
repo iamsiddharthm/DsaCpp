@@ -162,7 +162,7 @@ int main(){
     // reverseNum();
     // palidrome();
     // armstrong();
-    gcd2();
+    // gcd2();
     // NumOfdiv();
     // checkPrime();
     return 0; 

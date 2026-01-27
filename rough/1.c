@@ -1,13 +1,12 @@
 #include<stdio.h>
+// using namespace std;
+int main(){
+    int a=10,b=20,ans;
+    ans=mul(a,b);
+    printf("%d",ans);
+    return 0;
+}
 
-void main(){
-    int a=10;
-    ++a;
-    {
-        // int a=12;
-        ++a;
-        printf("%d \n",a);
-    }
-    ++a;
-    printf("%d \n",a);
-} 
+int mul(int x,int y){
+    return x*y;
+}
