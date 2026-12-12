@@ -1,12 +1,10 @@
-#include<stdio.h>
-
+#include<iostream>
+using namespace std;
 int main(){
-    int b=1;
-    int a=2;
-    int *q=&a;
-    int *p=&b;
-
-    printf("%d \n",p);
-    printf("%d",q);
+    int value=10;
+      int *ptr=&value;
+      cout<<ptr<<endl;
+      cout<< &value<<endl;
+      cout<<*ptr;
     return 0;
 }
